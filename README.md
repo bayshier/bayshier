@@ -14,10 +14,30 @@
         <img src="https://img.shields.io/badge/Ultra-Year-D97757?style=flat-square&labelColor=F0E8D8&color=D97757" alt="Claude Ultra Year" />
       </td>
       <td align="center" width="33%">
-        <img height="32" src="https://cdn.simpleicons.org/cursor/000000" alt="Cursor" /><br/>
-        <sub><b>Cursor</b></sub><br/>
+        <img height="32" src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini" /><br/>
+        <sub><b>Gemini</b></sub><br/>
         <sub>🏝️ 长期订阅</sub><br/>
-        <img src="https://img.shields.io/badge/Pro-Annual-555555?style=flat-square&labelColor=F0E8D8&logoColor=white&color=555555" alt="Cursor Pro Annual" />
+        <img src="https://img.shields.io/badge/AI_Pro-Year-8E75B2?style=flat-square&labelColor=F0E8D8&color=8E75B2" alt="Gemini AI Pro Year" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="33%">
+        <img height="32" src="https://cdn.simpleicons.org/deepseek/5786FE" alt="DeepSeek" /><br/>
+        <sub><b>DeepSeek</b></sub><br/>
+        <sub>🏝️ 长期订阅</sub><br/>
+        <img src="https://img.shields.io/badge/API-Long_Term-5786FE?style=flat-square&labelColor=F0E8D8&color=5786FE" alt="DeepSeek API Long Term" />
+      </td>
+      <td align="center" width="33%">
+        <img height="32" src="./public/imgs/glm-logo.svg" alt="GLM" /><br/>
+        <sub><b>GLM</b></sub><br/>
+        <sub>🏝️ 长期订阅</sub><br/>
+        <img src="https://img.shields.io/badge/Coding-Long_Term-3B5BFD?style=flat-square&labelColor=F0E8D8&color=3B5BFD" alt="GLM Coding Long Term" />
+      </td>
+      <td align="center" width="33%">
+        <img height="32" src="https://cdn.simpleicons.org/qwen/6950EF" alt="Qwen" /><br/>
+        <sub><b>Qwen</b></sub><br/>
+        <sub>🏝️ 长期订阅</sub><br/>
+        <img src="https://img.shields.io/badge/Coder-Long_Term-6950EF?style=flat-square&labelColor=F0E8D8&color=6950EF" alt="Qwen Coder Long Term" />
       </td>
     </tr>
   </table>
