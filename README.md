@@ -46,14 +46,16 @@
     <img src="https://readme-typing-svg.demolab.com/?lines=Android+Engineer;Kotlin+%E2%9C%A6+Compose+%E2%9C%A6+KMP;Material+3+Expressive;AI-Powered+Workflow&font=Nunito&weight=700&color=19C8B9&center=true&vCenter=true&width=560&height=60&duration=2500&pause=800" alt="Typing SVG" />
   </a>
 
-  <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/-Android-34A853?style=flat-square" alt="Android" />
-  <img src="https://img.shields.io/badge/-Compose-4285F4?style=flat-square" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/-Gradle-19C8B9?style=flat-square" alt="Gradle" />
-  <img src="https://img.shields.io/badge/-Hilt-4285F4?style=flat-square" alt="Hilt" />
-  <img src="https://img.shields.io/badge/-Coroutines-7F52FF?style=flat-square" alt="Coroutines" />
-  <img src="https://img.shields.io/badge/-Room-4285F4?style=flat-square" alt="Room" />
-  <img src="https://img.shields.io/badge/-Git-F05032?style=flat-square" alt="Git" />
+  <p>
+    <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin" />
+    <img src="https://img.shields.io/badge/-Android-34A853?style=flat-square" alt="Android" />
+    <img src="https://img.shields.io/badge/-Compose-4285F4?style=flat-square" alt="Jetpack Compose" />
+    <img src="https://img.shields.io/badge/-Gradle-19C8B9?style=flat-square" alt="Gradle" />
+    <img src="https://img.shields.io/badge/-Hilt-4285F4?style=flat-square" alt="Hilt" />
+    <img src="https://img.shields.io/badge/-Coroutines-7F52FF?style=flat-square" alt="Coroutines" />
+    <img src="https://img.shields.io/badge/-Room-4285F4?style=flat-square" alt="Room" />
+    <img src="https://img.shields.io/badge/-Git-F05032?style=flat-square" alt="Git" />
+  </p>
 
   <br/>
 
