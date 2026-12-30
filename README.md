@@ -117,6 +117,23 @@ AI Agent 工具链以 Kotlin 构建，每层独立可用——每个项目都配
 
 <p align="center"><img src="./public/imgs/island-divider.svg" width="440" alt="divider"/></p>
 
+### 🏗️ AI 基础设施 (AI Infrastructure)
+
+工作中的另一条线：为研发团队从 0 到 1 建设的持续集成底座——**提交 → 构建 → 签名 → 加固 → 10 渠道 → SVN 入库 → 通知**全链路无人值守，Android / HarmonyOS 双端出包，主-代理双节点并行分流；三个内网免登录门户（包查询 / 项目文档 / CI 状态看板）让测试、产品、运营自助查询。人只保留两个决策：**是否发布、发给谁**。
+
+内网运行，公开静态体验版与架构实录：
+
+<p align="center">
+  <a href="https://bayshier.github.io/ci-dashboard-demo/"><img src="./public/imgs/ci-infra-dashboard.jpg" width="100%" alt="CI 状态看板 · 双端打包与代理节点 · 打包热力图 · 线上版本走势"/></a>
+</p>
+
+<p align="center">
+  <a href="https://bayshier.github.io/ci-dashboard-demo/"><img src="https://img.shields.io/badge/CI_状态看板-静态体验版-19C8B9?style=flat-square&labelColor=F0E8D8" alt="CI Dashboard Demo" /></a>
+  <a href="https://bayshier.github.io/GYZApp/blog-jenkins-harmony.html"><img src="https://img.shields.io/badge/一条流水线两个系统-架构与踩坑实录-19C8B9?style=flat-square&labelColor=F0E8D8" alt="Pipeline Writeup" /></a>
+</p>
+
+<p align="center"><img src="./public/imgs/island-divider.svg" width="440" alt="divider"/></p>
+
 ### 🗺️ 贡献轨迹 (Contribution Graph)
 
 <div align="center">
