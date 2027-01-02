@@ -65,7 +65,7 @@
 </div>
 
 <p align="center">
-  <b>程序员，致力于分享有趣又有用的开源项目，希望每个人都能用 AI 得到更好的结果。</b><br/>
+  <b>AI 时代，token 是非常廉价的，但是原创的想法确实是常稀缺的，致力于分享有趣又有用的开源项目，希望每个人都能用 AI 得到更好的结果。</b><br/>
   <i>A programmer sharing fun &amp; useful open-source projects — so everyone can get better results with AI.</i>
 </p>
 
